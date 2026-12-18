@@ -19,7 +19,7 @@ Continue is configured through `config.yaml` (`~/.continue/config.yaml`, or open
 models:
   - name: LibertAI DeepSeek V4.1 Flash
     provider: openai
-    model: deepseek-v4.1-flash-1017
+    model: deepseek-v4.1-flash-1214
     apiBase: https://api.libertai.io/v1
     apiKey: YOUR_API_KEY
     roles:
@@ -49,5 +49,5 @@ curl -i https://api.libertai.io/libertai/auth/check \
 
 ## Models
 
-`deepseek-v4.1-flash-1017` is the recommended default for coding (1M context, vision, tools). See the full
+`deepseek-v4.1-flash-1214` is the recommended default for coding (1M context, vision, tools). See the full
 [model and pricing table](./index.md#models) for budget and TEE options.

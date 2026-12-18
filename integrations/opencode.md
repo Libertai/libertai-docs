@@ -39,7 +39,7 @@ OpenCode ignores `OPENAI_*` environment variables for custom providers; it needs
         "apiKey": "{env:LIBERTAI_API_KEY}"
       },
       "models": {
-        "deepseek-v4.1-flash-1017": {
+        "deepseek-v4.1-flash-1214": {
           "name": "DeepSeek V4.1 Flash"
         },
         "qwen3.6-35b-a3b": {
@@ -54,7 +54,7 @@ OpenCode ignores `OPENAI_*` environment variables for custom providers; it needs
 Then launch with the key in the environment:
 
 ```sh
-LIBERTAI_API_KEY=YOUR_API_KEY opencode --model libertai/deepseek-v4.1-flash-1017
+LIBERTAI_API_KEY=YOUR_API_KEY opencode --model libertai/deepseek-v4.1-flash-1214
 ```
 
 ## Verify it works
@@ -74,5 +74,5 @@ curl -i https://api.libertai.io/libertai/auth/check \
 
 ## Models
 
-`deepseek-v4.1-flash-1017` is the recommended default for coding agents (1M context, vision, tools). Add any model id from
+`deepseek-v4.1-flash-1214` is the recommended default for coding agents (1M context, vision, tools). Add any model id from
 the [model and pricing table](./index.md#models) to the `models` map and select it with `--model libertai/<id>`.
